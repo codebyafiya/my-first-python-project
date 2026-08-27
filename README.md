@@ -7,5 +7,9 @@ Subtraction
 Multiplication
 Division
 
+### Technology used
+Python 
+Tkinter
+
 ### Author 
 Afiya
